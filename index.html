@@ -13,7 +13,27 @@ section{padding:66px 0;border-bottom:1px solid var(--line)}h2{font-size:30px;fon
 @media(max-width:370px){.stats{font-size:11px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 .cover.previous{pointer-events:none}
-</style>
+#awards .cols{align-items:start;grid-template-columns:1.05fr 1fr;gap:6%}
+.history{display:grid;grid-template-columns:14px 1fr auto;gap:12px;align-items:center;position:relative;padding:14px 0;border:0}
+.history:before{content:"";width:7px;height:7px;background:var(--gold);border-radius:50%;margin-left:3px;box-shadow:0 0 0 4px #101010;z-index:1;align-self:start;margin-top:9px}
+.history:after{content:"";position:absolute;left:6px;top:0;height:100%;width:1px;background:#e5c59b48}
+.history:first-child:after{top:24px;height:calc(100% - 24px)}
+.history:last-child:after{height:24px}
+.history time,.lead time{display:block;font:20px/1.2 Georgia,serif;letter-spacing:1px;color:var(--gold);margin-bottom:5px}
+.history span,.lead{color:#efebe6;line-height:1.55}
+.frame{display:block;overflow:hidden;position:relative;border-radius:7px;width:76px;height:66px;background:#222}
+.frame img{position:absolute;max-width:none;height:auto;pointer-events:none}
+.frame:hover{outline:1px solid var(--gold)}
+.lead .frame{width:100%;height:auto;aspect-ratio:1.52;border-radius:10px;margin-bottom:16px}
+.lead{font-size:18px;margin:0}
+.lead time{display:inline;margin-right:12px}
+#archive{background:#101010;width:fit-content;height:fit-content;margin:auto;padding:12px;border-radius:12px}
+#archive::backdrop{background:#000d}
+#archive .frame{width:min(86vw,720px,67dvh * var(--ratio));height:auto;aspect-ratio:var(--ratio)}
+#archive .row{margin-top:12px;color:var(--gold)}
+#archive .row span{max-width:calc(100% - 54px);font-size:14px}
+@media(max-width:800px){.lead{font-size:16px;padding-bottom:20px;border-bottom:1px solid var(--line)}#awards .cols>div+div{margin-top:6px}.history{padding:11px 0;gap:9px}.history time{font-size:18px}.history:last-child:after{height:21px}.history:first-child:after{top:21px;height:calc(100% - 21px)}#awards h3{margin-top:32px}}
+@media(max-width:800px){#awards .cols{display:flex;flex-direction:column}#awards .cols>div{display:contents}#awards .cols>div>div:nth-child(2){order:3;width:100%}#awards ul,.lead{width:100%}#awards .cols>div>ul{padding-top:8px}}</style>
 <div id="home"><img class="cover" id="cover" src="media/p2.jpg" alt="张雨晨个人写真">
 <header class="wrap"><a class="brand" href="#home"><span class="wave" aria-hidden="true"><i style="height:9px"></i><i style="height:19px"></i><i style="height:29px"></i><i style="height:16px"></i><i style="height:23px"></i><i style="height:12px"></i><i style="height:6px"></i></span>JIONEY</a>
 <button id="menu" aria-label="导航菜单" aria-expanded="false"><svg viewBox="0 0 24 24"><path d="M2 8H22M2 16H22"/></svg></button><nav><a href="#about">个人简介</a><a href="#awards">演艺历程</a><a href="#venues">驻场经历</a><a href="#live">演出现场</a><a href="#gallery">个人写真</a></nav></header>
@@ -27,15 +47,7 @@ section{padding:66px 0;border-bottom:1px solid var(--line)}h2{font-size:30px;fon
 <p>经营自媒体五年，在抖音、微博、Bilibili 和小红书形成了自己的创作风格，全网粉丝共 50 万。</p>
 <h3>原创代表作</h3><p>《晚安早安》《遇》已上线酷狗音乐、网易云音乐。</p>
 <h3>演出配合</h3><p>自备麦克风、人声效果器与耳返监听设备。注重团队协作，可配合演出编排及道具制作。</p></div></section>
-<section id="awards"><small>HIGHLIGHTS</small><h2>演艺历程</h2><div class="cols"><div><h3>重要经历</h3><ul>
-<li><time>2023</time>华强北创客音乐节 · 特邀嘉宾</li>
-<li><time>2020</time>KKmall 时尚先生 · 第一名</li>
-<li><time>2018</time>白色系 G 男团成员</li>
-<li><time>2017</time>《快乐男声》广州赛区 50 强</li>
-<li><time>2016</time>入选 Like-U 男团，赴韩训练一年</li>
-<li><time>2014</time>“中国梦·唱响闪亮青春”总决赛三等奖</li>
-<li><time>2013</time>《中国最强音》深圳赛区 50 强</li></ul></div>
-<div><h3>赛事与特邀演出</h3><ul><li>深圳 GAI 头艺术节 · 歌手争霸赛亚军</li><li>“梦想最动听”歌手大赛 · 季军</li><li>深圳湾·SIYoung · 特邀嘉宾</li><li>深圳市“明日之星”与“城市之星”特邀嘉宾</li><li>沙井音乐节 · 乐队主唱</li></ul></div></div></section>
+<section id="awards"><small>HIGHLIGHTS</small><h2>演艺历程</h2><div class="cols"><div><div class="lead"><button class="frame" data-ratio="1.3247232472324724" data-full="width:401.1142%;left:-299.8607%;top:-197.7860%" aria-label="2023 · 华强北创客音乐节 · 特邀嘉宾"><img loading="lazy" alt="" src="media/win.png" style="width:401.1142%;left:-299.8607%;top:-234.3120%"></button><time>2023</time>华强北创客音乐节 · 特邀嘉宾</div><div><h3>赛事与特邀演出</h3><ul><li>深圳 GAI 头艺术节 · 歌手争霸赛亚军</li><li>“梦想最动听”歌手大赛 · 季军</li><li>深圳湾·SIYoung · 特邀嘉宾</li><li>深圳市“明日之星”与“城市之星”特邀嘉宾</li><li>沙井音乐节 · 乐队主唱</li></ul></div></div><div><ul><li class="history"><span><time>2020</time>KKmall 时尚先生 · 第一名</span><button class="frame" data-ratio="0.7446043165467626" data-full="width:695.6522%;left:-416.9082%;top:-190.2878%" aria-label="2020 · KKmall 时尚先生 · 第一名"><img loading="lazy" alt="" src="media/win.png" style="width:695.6522%;left:-416.9082%;top:-321.6001%"></button></li><li class="history"><span><time>2018</time>白色系 G 男团成员</span><button class="frame" data-ratio="1.5333333333333334" data-full="width:544.4234%;left:-441.7769%;top:-207.8261%" aria-label="2018 · 白色系 G 男团成员"><img loading="lazy" alt="" src="media/win.png" style="width:724.9428%;left:-604.8398%;top:-207.8261%"></button></li><li class="history"><span><time>2017</time>《快乐男声》广州赛区 50 强</span><button class="frame" data-ratio="0.7392086330935251" data-full="width:700.7299%;left:-317.2749%;top:-189.3885%" aria-label="2017 · 《快乐男声》广州赛区 50 强"><img loading="lazy" alt="" src="media/win.png" style="width:700.7299%;left:-317.2749%;top:-322.9116%"></button></li><li class="history"><span><time>2016</time>入选 Like-U 男团，赴韩训练一年</span><button class="frame" data-ratio="0.7492795389048992" data-full="width:553.8462%;left:-452.3077%;top:-1.7291%" aria-label="2016 · 入选 Like-U 男团，赴韩训练一年"><img loading="lazy" alt="" src="media/win.png" style="width:553.8462%;left:-452.3077%;top:-29.4988%"></button></li><li class="history"><span><time>2014</time>“中国梦·唱响闪亮青春”<br>总决赛三等奖</span><button class="frame" data-ratio="0.7289855072463768" data-full="width:572.5646%;left:-365.8052%;top:-2.6087%" aria-label="2014 · “中国梦·唱响闪亮青春”总决赛三等奖"><img loading="lazy" alt="" src="media/win.png" style="width:572.5646%;left:-365.8052%;top:-33.1014%"></button></li><li class="history"><span><time>2013</time>《中国最强音》深圳赛区 50 强</span><button class="frame" data-ratio="0.7485294117647059" data-full="width:565.8153%;left:-259.5285%;top:-2.9412%" aria-label="2013 · 《中国最强音》深圳赛区 50 强"><img loading="lazy" alt="" src="media/win.png" style="width:565.8153%;left:-259.5285%;top:-31.4431%"></button></li></ul></div></div></section>
 <section id="venues"><small>RESIDENCIES</small><h2>驻场经历</h2><div class="cols"><div><h3>Club</h3><div class="list">Muse、尚尚、三亚夜电旗下多家门店<br>新地 Club　 /　 英皇 Club<br>古奇 Club　 /　 斑马 Club<br>哈曼 Club　 /　 壹心 Club<br>岳阳 M2　 /　 张家界 M2<br>Super Monkey · 湖南长沙、怀化</div></div><div><h3>Live House</h3><div class="list">地球表面 LIVEHOUSE · 龙华店<br>地球表面 LIVEHOUSE · 明治店<br>Halo LIVE<br>TANG LIVE HOUSE<br>桐 Live House<br>V+ Live House</div></div></div></section>
 <section id="live"><small>LIVE SESSIONS</small><h2>演出现场</h2>
 <h3>演唱</h3><div class="grid"></div>
@@ -43,6 +55,7 @@ section{padding:66px 0;border-bottom:1px solid var(--line)}h2{font-size:30px;fon
 <section id="gallery"><small>PORTRAITS</small><h2>个人写真</h2><div class="photos"></div></section></main>
 <footer class="wrap"><span class="brand">JIONEY</span><a href="#home">返回顶部 ↑</a></footer>
 <dialog aria-label="媒体预览"><button class="circle" id="close" aria-label="关闭">×</button><div class="viewer"><div id="media" style="display:flex"></div><div class="row"><button class="circle" aria-label="上一项">‹</button><span id="caption"></span><button class="circle" aria-label="下一项">›</button></div></div></dialog>
+<dialog id="archive" aria-label="演艺历程照片"><div class="frame"></div><div class="row"><span></span><button class="circle" aria-label="关闭照片">×</button></div></dialog>
 <script>
 const $=s=>document.querySelector(s),all=s=>document.querySelectorAll(s),dlg=$('dialog'),box=$('#media'),menu=$('#menu')
 function toggle(open){$('nav').classList.toggle('open',open);menu.setAttribute('aria-expanded',open)}
@@ -94,4 +107,15 @@ all('.viewer button').forEach((b,i)=>b.onclick=()=>show(index+(i?1:-1),videoMode
 document.onkeydown=e=>{if(e.key=='Escape')toggle(false);if(dlg.open&&e.target.tagName!='VIDEO'&&['ArrowRight','ArrowLeft'].includes(e.key))show(index+(e.key=='ArrowRight'?1:-1),videoMode)}
 function swipe(el,fn){let start;el.ontouchstart=e=>start=e.touches[0];el.ontouchend=e=>{let t=e.changedTouches[0],dx=start.clientX-t.clientX;if(Math.abs(dx)>55&&Math.abs(dx)>Math.abs(start.clientY-t.clientY)*1.5)fn(Math.sign(dx))}}
 swipe(box,n=>{if(!videoMode)show(index+n,false)})
+const archive=$('#archive')
+all('#awards .frame').forEach(btn=>btn.onclick=()=>{
+ const pic=btn.firstElementChild.cloneNode()
+ pic.loading='eager'
+ pic.style.cssText=btn.dataset.full
+ $('#archive .frame').style.setProperty('--ratio',btn.dataset.ratio)
+ $('#archive .frame').replaceChildren(pic)
+ $('#archive span').textContent=btn.getAttribute('aria-label')
+ archive.showModal()
+})
+archive.onclick=()=>archive.close()
 </script></html>
